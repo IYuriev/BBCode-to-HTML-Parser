@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BBCode Parser Result</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .bbcode-input { background: #f5f5f5; padding: 20px; border-left: 4px solid #007acc; margin-bottom: 20px; }
+        .html-output { background: #f9f9f9; padding: 20px; border-left: 4px solid #28a745; }
+        pre { background: #2d3748; color: #e2e8f0; padding: 15px; border-radius: 5px; overflow-x: auto; }
+        code { font-family: 'Courier New', monospace; }
+        strong { font-weight: bold; }
+        em { font-style: italic; }
+        .stats { background: #e3f2fd; padding: 10px; border-radius: 5px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>BBCode Parser Test Results</h1>
+
+    <h2>Original BBCode Input</h2>
+    <div class="bbcode-input">
+        <pre>[b][size=20]Ласкаво просимо до нашого форуму![/size][/b]
+
+[color=#666666]Тут ви можете спілкуватись та ділитись ідеями[/color]
+
+---
+
+[b]Останні новини:[/b]
+
+[list=1]
+[*][b]Оновлення системи безпеки[/b]
+   [i]Опубліковано: 15 грудня 2024[/i]
+   
+   Ми впровадили нові заходи безпеки для захисту ваших даних.
+   Всі з'єднання тепер використовують [color=blue]TLS 1.3[/color].
+   
+   [url=https://example.com/security]Докладніше[/url]
+
+[*][b]Новий розділ з посібниками[/b]
+   [i]Опубліковано: 10 грудня 2024[/i]
+   
+   Додано розділ з посібниками. Ви знайдете:
+   - Посібник для початківців
+   - Просунуті техніки
+   - Часті питання
+
+[*][b]Технічне обслуговування[/b]
+   [color=red]Увага![/color] 20 грудня з 02:00 до 04:00 буде технічне обслуговування.
+[/list]
+
+---
+
+[b]Популярні теми:[/b]
+
+[list]
+[*][url=https://forum.example.com/topic/1]Як налаштувати профіль?[/url] - 245 відповідей
+[*][url=https://forum.example.com/topic/2]Проблеми з завантаженням[/url] - 89 відповідей
+[*][url=https://forum.example.com/topic/3]Поради з оптимізації[/url] - 156 відповідей
+[/list]
+
+---
+
+[b]Приклад коду:[/b]
+
+[code=javascript]
+function greetUser(username) {
+    console.log(`Привіт, ${username}!`);
+    return username;
+}
+[/code]
+
+---
+
+[b]Зображення:[/b]
+
+[img width=200]https://picsum.photos/200/150[/img]
+
+---
+
+[b][color=#2E8B57]Контактна інформація:[/color][/b]
+
+Пишіть нам: [color=#4169E1]support@example.com[/color]
+
+[i]Ми завжди раді допомогти![/i] 😊
+
+---
+
+[color=#808080][size=12]© 2024 Наш Форум[/size][/color]</pre>
+    </div>
+
+    <h2>Generated HTML Output</h2>
+    <div class="html-output">
+        <strong><span style="font-size: 20px">Ласкаво просимо до нашого форуму!</span></strong><br><br><span style="color: #666666">Тут ви можете спілкуватись та ділитись ідеями</span><br><br>---<br><br><strong>Останні новини:</strong><br><br><ol>
+<li><strong>Оновлення системи безпеки</strong><br>   <em>Опубліковано: 15 грудня 2024</em><br>   <br>   Ми впровадили нові заходи безпеки для захисту ваших даних.<br>   Всі з'єднання тепер використовують <span style="color: blue">TLS 1.3</span>.<br>   <br>   <a href="https://example.com/security">Докладніше</a><br><br></li>
+<li><strong>Новий розділ з посібниками</strong><br>   <em>Опубліковано: 10 грудня 2024</em><br>   <br>   Додано розділ з посібниками. Ви знайдете:<br>   - Посібник для початківців<br>   - Просунуті техніки<br>   - Часті питання<br><br></li>
+<li><strong>Технічне обслуговування</strong><br>   <span style="color: red">Увага!</span> 20 грудня з 02:00 до 04:00 буде технічне обслуговування.<br></li>
+</ol><br><br>---<br><br><strong>Популярні теми:</strong><br><br><ul>
+<li><a href="https://forum.example.com/topic/1">Як налаштувати профіль?</a> - 245 відповідей<br></li>
+<li><a href="https://forum.example.com/topic/2">Проблеми з завантаженням</a> - 89 відповідей<br></li>
+<li><a href="https://forum.example.com/topic/3">Поради з оптимізації</a> - 156 відповідей<br></li>
+</ul><br><br>---<br><br><strong>Приклад коду:</strong><br><br><pre><code><br>function greetUser(username) {<br>    console.log(`Привіт, ${username}!`);<br>    return username;<br>}<br></code></pre><br><br>---<br><br><strong>Зображення:</strong><br><br><img src="https://picsum.photos/200/150" alt="" width="200"><br><br>---<br><br><strong><span style="color: #2E8B57">Контактна інформація:</span></strong><br><br>Пишіть нам: <span style="color: #4169E1">support@example.com</span><br><br><em>Ми завжди раді допомогти!</em> 😊<br><br>---<br><br><span style="color: #808080"><span style="font-size: 12px">© 2024 Наш Форум</span></span>
+    </div>
+
+    <div class="stats">
+        <h3>Statistics</h3>
+        <p><strong>Tokens processed:</strong> 111</p>
+        <p><strong>AST nodes:</strong> 27</p>
+        <p><strong>Processing time:</strong> 1ms</p>
+    </div>
+
+    <h2>Individual Test Cases</h2>
+    <div id="test-cases"></div>
+
+    <script>
+        const testResults = [{"input":"[b]Bold text[/b]","output":"<strong>Bold text</strong>","index":1},{"input":"[i]Italic text[/i]","output":"<em>Italic text</em>","index":2},{"input":"[url=https://example.com]Link[/url]","output":"<a href=\"https://example.com\">Link</a>","index":3},{"input":"[b][i]Nested[/i][/b]","output":"<strong><em>Nested</em></strong>","index":4},{"input":"Plain text","output":"Plain text","index":5},{"input":"[unknown]Unknown tag[/unknown]","output":"[unknown]Unknown tag[/unknown]","index":6}];
+
+        const container = document.getElementById('test-cases');
+        testResults.forEach(function(test) {
+            const div = document.createElement('div');
+            div.style.marginBottom = '15px';
+            div.style.padding = '10px';
+            div.style.border = '1px solid #ddd';
+            div.style.borderRadius = '5px';
+            div.innerHTML = '<strong>Test ' + test.index + ':</strong><br>' +
+                '<code style="background: #f0f0f0; padding: 2px 4px;">' +
+                test.input.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;") +
+                '</code><br>' +
+                '<strong>Result:</strong> ' + test.output;
+            container.appendChild(div);
+        });
+    </script>
+</body>
+</html>
